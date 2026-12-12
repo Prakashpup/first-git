@@ -1,1 +1,1 @@
-print("Division:", 15/3)
+print("Division:", 18/3)
